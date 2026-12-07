@@ -14,7 +14,7 @@ const JobListings = ({isHome}) => {
         try {
           const resultado = await fetch(apiUrl)
           const data = await resultado.json()
-          isHome ? setJobs(data.data):setJobs(data)
+          isHome ? setJobs(data.data):setJobs(data.data)
         } catch (error) {
           console.log("Error trayendo los datos", error)
         }finally{
